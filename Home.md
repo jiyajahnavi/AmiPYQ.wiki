@@ -9,7 +9,6 @@ Whether you're a user trying to find PYQs or a developer/contributor looking to 
 ## 🔗 Useful Pages
 
 - [Getting Started](./Getting-Started)
-- [Folder Structure Explained](./Folder-Structure-Explained)
 - [How to Contribute](./How-to-Contribute)
 - [Submitting Question Papers](./Submitting-Question-Papers)
 - [Feature Roadmap](./Feature-Roadmap)
